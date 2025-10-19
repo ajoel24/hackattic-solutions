@@ -1,0 +1,23 @@
+[project]
+name = "hackattic-solutions"
+version = "0.1.0"
+description = "Solutions to the Hackattic challenges"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Andrew Joel", email = "drew.devops@gmail.com"},
+] 
+classifiers = [
+  "Programming Language :: Python"
+]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "ipykernel==7.0.1",
+    "ipython==8.37.0",
+    "python-dotenv==1.1.1",
+    "requests==2.32.5",
+]
+
+[project.urls]
+Repository = "https://github.com/ajoel24/hackattic-solutions.git"
